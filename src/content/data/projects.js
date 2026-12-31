@@ -50,7 +50,7 @@ export const projectInformation = [
     "video": '<iframe style="width:315px; max-width:100%; aspect-ratio:9/16; height:auto; display:block; margin:0 auto; border-radius:0.5rem;" src="https://www.youtube.com/embed/OMb0KnwQjGY" title="Fruit Sort" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
 },
 {
-    "title": "BBatlle",
+    "title": "BBattle",
     "name": "Personal Contributions",
     "dataType": "list",
     "data": "This is a hobby project built using Uneal Engine. /n This was built entierly from scratch with art assets sourced from Unreal store and other open source repo.",
