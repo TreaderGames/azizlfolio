@@ -49,4 +49,11 @@ export const projectInformation = [
     "data": "Implemented the core sorting algorithm\nImplemented a separate algorithm for fruit tweening and visual sorting that collects the end result from the sorting algorithm and generates tweening sequence.\nBuilt the level design tool with variable grid size\nAdded powerups like bomb, hammer and undo\nResponsible for the meta UI layers setting’s, store’s game star and end screen etc",
     "video": '<iframe style="width:315px; max-width:100%; aspect-ratio:9/16; height:auto; display:block; margin:0 auto; border-radius:0.5rem;" src="https://www.youtube.com/embed/OMb0KnwQjGY" title="Fruit Sort" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
 },
+{
+    "title": "BBatlle",
+    "name": "Personal Contributions",
+    "dataType": "list",
+    "data": "This is a hobby project built using Uneal Engine. /n This was built entierly from scratch with art assets sourced from Unreal store and other open source repo.",
+    "video": '<iframe style="width:800px; max-width:100%; aspect-ratio:16/9; height:auto; display:block; margin:0 auto; border-radius:0.5rem;" src="https://www.youtube.com/embed/TcaRZbYuCYg" title="BBattle" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+},
 ]
